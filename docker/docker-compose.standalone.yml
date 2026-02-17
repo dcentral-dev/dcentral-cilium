@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  dcentral-cilium:
+    build: ..
+    image: dcentral-cilium:latest
+    container_name: dcentral-cilium-standalone
+    ports:
+      - "8080:8080"
+    environment:
+      - LOG_LEVEL=info
+    # Add lab-specific configuration
